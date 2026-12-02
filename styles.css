@@ -557,6 +557,10 @@ p {
   gap: 0.75rem 1.25rem;
 }
 
+.option-grid--stack {
+  grid-template-columns: 1fr;
+}
+
 .option-grid li {
   display: flex;
   align-items: baseline;
@@ -1700,6 +1704,10 @@ p {
     row-gap: 0.35rem;
   }
 
+  .option-grid--stack li {
+    flex-wrap: nowrap;
+  }
+
   .option-name {
     flex: 1 1 auto;
     min-width: 0;
@@ -1753,6 +1761,10 @@ p {
 
   .price-card--main {
     padding-right: 6.4rem;
+  }
+
+  .price-card--main .price-details {
+    margin-right: calc(1.2rem - 6.4rem);
   }
 
   .price-card-perk {
